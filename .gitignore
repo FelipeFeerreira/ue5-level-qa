@@ -1,0 +1,11 @@
+build/
+*.o
+*.a
+.DS_Store
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+*.sln
+*.suo
+.vs/

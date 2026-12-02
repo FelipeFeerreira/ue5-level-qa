@@ -1,0 +1,28 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1.0",
+	"FriendlyName": "Level QA",
+	"Description": "One command level QA for Unreal Engine 5: actors without collision, broken material references, duplicate asset names, estimated draw calls per actor and oversized textures. Writes a Markdown report and a log.",
+	"Category": "Editor",
+	"CreatedBy": "Felipe Ferreira dos Reis",
+	"CreatedByURL": "https://felipefeerreira.github.io/games/",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": false,
+	"IsBetaVersion": true,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "LevelQACore",
+			"Type": "Runtime",
+			"LoadingPhase": "PreDefault"
+		},
+		{
+			"Name": "LevelQA",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit"
+		}
+	]
+}

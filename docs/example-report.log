@@ -1,0 +1,21 @@
+[LevelQA] run level=/Game/Maps/Demo_Lvl.Demo_Lvl engine=5.4 (fixture) captured=2026-12-02T10:00:00Z
+[LevelQA] budgets textureMax=2048 drawCallsPerActor=24
+[LevelQA][ERROR] ActorNoCollision subject="SM_Fence_01" detail="StaticMeshActor is visible but cannot be collided with (StaticMeshComponent: collision disabled)"
+[LevelQA][ERROR] ActorNoCollision subject="SM_Fence_02" detail="StaticMeshActor is visible but cannot be collided with (StaticMeshComponent: collision disabled)"
+[LevelQA][ERROR] ActorNoCollision subject="SM_Fence_03" detail="StaticMeshActor is visible but cannot be collided with (StaticMeshComponent: collision disabled)"
+[LevelQA][ERROR] ActorNoCollision subject="SM_Statue" detail="StaticMeshActor is visible but cannot be collided with (StaticMeshComponent: mesh has no collision geometry)"
+[LevelQA][ERROR] BrokenMaterialReference subject="SM_Console / StaticMeshComponent / Panel" detail="material reference does not resolve: /Game/Materials/Deleted/M_ControlPanel.M_ControlPanel"
+[LevelQA][ERROR] BrokenMaterialReference subject="SM_Console / StaticMeshComponent / Vents" detail="material reference does not resolve: /Game/Materials/Deleted/M_Vent.M_Vent"
+[LevelQA][ERROR] BrokenMaterialReference subject="SM_Door_01 / StaticMeshComponent / Handle" detail="material reference does not resolve: /Game/Materials/Deleted/M_Handle.M_Handle"
+[LevelQA][ERROR] BrokenMaterialReference subject="SM_Door_02 / StaticMeshComponent / Handle" detail="material reference does not resolve: /Game/Materials/Deleted/M_Handle.M_Handle"
+[LevelQA][WARN] AssetDuplicateName subject="Crate_SM" detail="2 assets named the same: /Game/Props/SetA/Crate_SM, /Game/Props/SetB/Crate_SM"
+[LevelQA][WARN] AssetDuplicateName subject="M_Rock" detail="2 assets named the same: /Game/Materials/M_Rock, /Game/Props/Materials/M_Rock"
+[LevelQA][WARN] AssetDuplicateName subject="T_Grid" detail="2 assets named the same: /Game/Textures/T_Grid, /Game/Props/Textures/T_Grid"
+[LevelQA][WARN] OversizedTexture subject="/Game/Textures/T_Big_0.T_Big_0" detail="4096x4096 exceeds 2048 (max dimension 4096); used by SM_Tower_A"
+[LevelQA][WARN] OversizedTexture subject="/Game/Textures/T_Big_1.T_Big_1" detail="8192x512 exceeds 2048 (max dimension 8192); used by SM_Tower_A"
+[LevelQA][WARN] OversizedTexture subject="/Game/Textures/T_Big_2.T_Big_2" detail="4096x2048 exceeds 2048 (max dimension 4096); used by SM_Tower_A"
+[LevelQA][WARN] OversizedTexture subject="/Game/Textures/T_Big_3.T_Big_3" detail="512x8192 exceeds 2048 (max dimension 8192); used by SM_Tower_A"
+[LevelQA][WARN] OversizedTexture subject="/Game/Textures/T_Big_4.T_Big_4" detail="8192x8192 exceeds 2048 (max dimension 8192); used by SM_Tower_A"
+[LevelQA][WARN] DrawCallBudgetPerActor subject="SM_Tower_A" detail="30 estimated draw calls (5 components x sections, budget 24)"
+[LevelQA][WARN] DrawCallBudgetPerActor subject="SM_Tower_B" detail="27 estimated draw calls (3 components x sections, budget 24)"
+[LevelQA] summary actors=53 meshComponents=59 estimatedDrawCalls=113 textures=30 assets=48 errors=8 warnings=10
